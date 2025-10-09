@@ -1,6 +1,6 @@
 ## Rate Limiter Service - Async Rust
 
-A very simple microservice that throttles incoming requests based on IP. It utilizes Semaphores for managing which
+A very simple microservice that throttles incoming requests based on arrival time. It utilizes Semaphores for managing which
 requests will make it through. Additionally, it can also simulate such throttling itself, simply run locally after
 building and running with cargo:
 
